@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.6"
+  version: "0.11.7"
 
 package:
   name: fps-contents
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-contents/fps_contents-${{ version }}.tar.gz
-    sha256: b3a5c93e817103d19b05fe874b710434d545f5ebb34ab58f34fe466eb1aaca72
+    sha256: 433bbd191143a92a7f45b61e99c822b9d3f30152c03213b496c85ac41357be80
 
 build:
   noarch: python
